@@ -24,6 +24,30 @@
           "value": "固定主指标后，首项的平均值会随排列长度变化。这个猜想预言描述这种变化的有理函数的次数与首项系数。"
         }
       },
+      "review": {
+        "boundary_cases": "At n=k=1 or n=k=2 there is no permutation of major index k. At n=k=3 the decreasing permutation has major index 3. At n>k, swapping positions k and k+1 in the identity realizes k. Keeping n=k under the cardinality guard is essential.",
+        "correspondence": {
+          "conclusion": "P and Q are monic rational polynomials of exact respective degrees k+1 and k. The mean is P(n) divided by (k+1)Q(n) with Q(n) nonzero wherever the conditional mean is defined.",
+          "correspondence": "P and Q are chosen for each k before n is quantified. Nonzero Q(n) enforces an ordinary evaluated quotient. Upstream defines Q as k! times the class count on n ≥ k. Equivalently, any witnesses to its public equality have nonzero Q(n), since the nonempty mean of positive letters is strictly positive.",
+          "definitions": "Use permutations of Fin n. Position i.val + 1 is a descent when its successor exists and has a smaller value. The first letter adds one to the value at zero. Filter the whole finite permutation type and divide the first-letter sum by its cardinality.",
+          "hypotheses": "Natural k is positive, n is at least k, and the conditional class has nonzero cardinality.",
+          "reviewer": "site-review-DQpxAC8xT83Mwp6pG9MI7gGs0P5D_zFaMSCKh5Vahoo",
+          "scope": "This is the general assertion. Equations (5.3)–(5.6) display k=1,2,3,4. The inversion-number statistic in Conjecture 5.1 has a different conditioning event.",
+          "source_statement": "Kagey, arXiv:2112.05281v1, section 5.2, conjecture 5.2, p. 20. The opening statement gives a rational function in n for the first letter conditional on a fixed positive major index."
+        },
+        "dependencies": "The target uses only Mathlib finite permutations, finite sums, rational arithmetic and polynomial evaluation. The later trureturing proof is cited independently.",
+        "domains": "Natural lengths and major indices, finite permutations, rational first-letter means and polynomials over the rationals.",
+        "evidence": {
+          "audit_sha256": "7ac21dc1580c41fda8bd26b213be38957e635b991bbc6704faaaee00da4935e8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "45b17c4091d505f0c5a6fb76956114daba6d69cedd0ae6c5a917d961cdd1783a"
+        },
+        "nonvacuity": "When n=2 and k=1 the permutation 21 is the only witness and the mean is 2. For any k>0 the class is nonempty at n=k+1.",
+        "preparer": "site-publication-8738e093a1e26b5245b593e2fd6db97608c7219a",
+        "reviewer": "site-review-DQpxAC8xT83Mwp6pG9MI7gGs0P5D_zFaMSCKh5Vahoo",
+        "source_sha256": "d5290953a31f158f70bd69de71f03b4417d352e4f479ee817db0f9775a092390",
+        "target_digest": "6139974b99ad83e5d34fad2ab85f3664f5020f4e935e4a66b87ad400cc6556ba"
+      },
       "source": {
         "authors": [
           "Peter Kagey"
@@ -34,7 +58,7 @@
         "revision": "8738e093a1e26b5245b593e2fd6db97608c7219a",
         "sha256": "d5290953a31f158f70bd69de71f03b4417d352e4f479ee817db0f9775a092390"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "6139974b99ad83e5d34fad2ab85f3664f5020f4e935e4a66b87ad400cc6556ba"
     }
   }
