@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At n=k=1 or n=k=2 there is no permutation of major index k. At n=k=3 the decreasing permutation has major index 3. At n>k, swapping positions k and k+1 in the identity realizes k. Keeping n=k under the cardinality guard is essential.",
+      "clause": "fixed-major-index",
+      "conclusion": "P and Q are monic rational polynomials of exact respective degrees k+1 and k. The mean is P(n) divided by (k+1)Q(n) with Q(n) nonzero wherever the conditional mean is defined.",
+      "definitions": "Use permutations of Fin n. Position i.val + 1 is a descent when its successor exists and has a smaller value. The first letter adds one to the value at zero. Filter the whole finite permutation type and divide the first-letter sum by its cardinality.",
+      "dependencies": "The target uses only Mathlib finite permutations, finite sums, rational arithmetic and polynomial evaluation. The later trureturing proof is cited independently.",
+      "hypotheses": "Natural k is positive, n is at least k, and the conditional class has nonzero cardinality.",
+      "nonvacuity": "When n=2 and k=1 the permutation 21 is the only witness and the mean is 2. For any k>0 the class is nonempty at n=k+1.",
+      "quantifiers": "The quantifier over positive k precedes the two existential polynomials, which in turn precede n. The same pair works on the entire admissible n domain.",
+      "scope_and_credit": "This is the general assertion. Equations (5.3)–(5.6) display k=1,2,3,4. The inversion-number statistic in Conjecture 5.1 has a different conditioning event. Peter Kagey stated the conjecture in 2021. The later trureturing theorem KageyMajorIndexFirstLetter.result proves the general rational form. Its construction has denominator polynomial Q(n) equal to k! times the number of permutations of major index k for n ≥ k.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "45b17c4091d505f0c5a6fb76956114daba6d69cedd0ae6c5a917d961cdd1783a",
+  "repository": "lean4human/L4H-20261207-180026-0554-KageyMajorIndexFirstLetter",
+  "reviewer_operation": "site-review-DQpxAC8xT83Mwp6pG9MI7gGs0P5D_zFaMSCKh5Vahoo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Checked the conjecture in its arXiv HTML anchor and PDF page 20, including the order of quantifiers and normalization of the displayed quotient. Compared the frozen target’s bytes and bilingual manuscript to the definitions of the upstream claim. The four displayed instances are illustrations accompanying the general assertion.",
+  "source_digest": "d5290953a31f158f70bd69de71f03b4417d352e4f479ee817db0f9775a092390",
+  "target_id": "proposition"
+}
